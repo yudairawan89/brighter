@@ -1,0 +1,5 @@
+partition,texts,variants,observed_labels,positive_labels,texts_with_ge2_positives,positive_rate_pct
+Train,63903,27,379440,60611,10937,15.97
+Development,8289,27,49521,7540,1255,15.23
+Test,37817,26,225837,36084,6572,15.98
+Combined,110009,27,654798,104235,18764,15.92
